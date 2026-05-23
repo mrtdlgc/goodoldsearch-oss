@@ -1,0 +1,20 @@
+{
+  "name": "good-old-search",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/clean-dist.mjs && tsc -p tsconfig.build.json && node scripts/copy-static.mjs && node scripts/build-seo-files.mjs",
+    "dev": "npm run build && node scripts/serve-dist.mjs",
+    "preview": "node scripts/serve-dist.mjs",
+    "smoke": "npm run build && node scripts/smoke-engines.mjs",
+    "smoke:live": "npm run build && node scripts/smoke-engines.mjs --live",
+    "smoke:live:strict": "npm run build && node scripts/smoke-engines.mjs --live --strict-live",
+    "test": "npm run build && node tests/query.test.mjs && node scripts/smoke-engines.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.5.3"
+  }
+}

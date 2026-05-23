@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Privacy Policy for Good Old Search, including local browser storage, generated query links, outbound third-party services, and hosting logs."
+    />
+    <title>Privacy Policy | Good Old Search</title>
+    <link rel="canonical" href="https://goodoldsearch.com/privacy.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Privacy Policy | Good Old Search" />
+    <meta
+      property="og:description"
+      content="Privacy Policy for Good Old Search, including browser storage, generated query links, and hosting logs."
+    />
+    <meta property="og:url" content="https://goodoldsearch.com/privacy.html" />
+    <meta property="og:image" content="https://goodoldsearch.com/og-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Good Old Search branded card with the message Search like the web still has links." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Privacy Policy | Good Old Search" />
+    <meta
+      name="twitter:description"
+      content="Privacy Policy for Good Old Search, including browser storage, generated query links, and hosting logs."
+    />
+    <meta name="twitter:image" content="https://goodoldsearch.com/og-card.png" />
+    <meta name="twitter:image:alt" content="Good Old Search branded card with the message Search like the web still has links." />
+    <script>
+      (() => {
+        try {
+          const theme = localStorage.getItem("good-old-search-theme");
+          if (theme === "dark" || theme === "light") {
+            document.documentElement.dataset.theme = theme;
+          }
+        } catch {}
+      })();
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page legal-page">
+      <header class="page-head">
+        <div class="topbar">
+          <div class="topbar-left">
+            <a class="brand" href="./" aria-label="Good Old Search">
+              <span class="brand-word brand-word-good">Good</span>
+              <span class="brand-word brand-word-old">Old</span>
+              <span class="brand-word brand-word-search">Search</span>
+            </a>
+            <nav class="page-nav" aria-label="Pages">
+              <a class="nav-link" href="./">Simple</a>
+              <a class="nav-link" href="./advanced.html">Advanced Lab</a>
+              <a class="nav-link" href="./shodan.html">Shodan</a>
+              <a class="nav-link" href="./crtsh.html">crt.sh</a>
+              <a class="nav-link" href="./wayback.html">Wayback</a>
+            </nav>
+          </div>
+        </div>
+        <div class="masthead">
+          <p class="eyebrow">Legal</p>
+          <h1>Privacy Policy.</h1>
+          <p class="tagline">What Good Old Search stores, sends, and measures.</p>
+        </div>
+      </header>
+
+      <main class="legal-article">
+        <p class="legal-muted">Effective date: May 23, 2026</p>
+
+        <section>
+          <h2>Overview</h2>
+          <p>Good Old Search is built to run mostly in your browser. It does not require an account, payment, login, or profile. The site builds query strings and links that you can copy or open in external services.</p>
+        </section>
+
+        <section>
+          <h2>Information Stored in Your Browser</h2>
+          <p>The site may store small preferences in your browser, such as your light or dark theme choice and the local sludge blocklist used by the simple search page. This data stays in your browser unless you clear it or your browser removes it.</p>
+        </section>
+
+        <section>
+          <h2>Queries and Outbound Links</h2>
+          <p>Some pages put query settings in the URL so you can copy or share a built search. If you share that URL, anyone with the link can see the query values in it. When you click a generated search link, the destination service receives the query and may receive normal browser information such as your IP address, user agent, referrer, cookies for that service, and account status with that service.</p>
+        </section>
+
+        <section>
+          <h2>Server and Hosting Logs</h2>
+          <p>The hosting provider, CDN, or web server may keep standard operational logs, such as request time, URL path, IP address, browser details, and error information. These logs are used for security, debugging, uptime, and abuse prevention.</p>
+        </section>
+
+        <section>
+          <h2>What We Do Not Do</h2>
+          <ul>
+            <li>We do not require an account.</li>
+            <li>We do not process payments.</li>
+            <li>We do not intentionally collect sensitive personal information through forms.</li>
+            <li>We do not sell personal information.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Changes</h2>
+          <p>This policy may be updated as the site changes. The effective date above indicates the latest version published on this page.</p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>Good Old Search is a query builder, not a search engine.</span>
+        <nav aria-label="Legal links">
+          <a href="./terms.html">Terms</a>
+          <a href="./privacy.html">Privacy</a>
+        </nav>
+      </footer>
+    </div>
+  </body>
+</html>

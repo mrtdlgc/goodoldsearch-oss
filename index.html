@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Good Old Search is a small search workbench for exact phrases, old docs, forum threads, source filters, exclusions, and one-click searches across Google, Brave, DuckDuckGo, Kagi, HN, GitHub, and more."
+    />
+    <title>Good Old Search</title>
+    <link rel="canonical" href="https://goodoldsearch.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Good Old Search" />
+    <meta
+      property="og:description"
+      content="A small search workbench for exact phrases, old docs, forum threads, source filters, exclusions, and one-click searches across useful engines."
+    />
+    <meta property="og:url" content="https://goodoldsearch.com/" />
+    <meta property="og:image" content="https://goodoldsearch.com/og-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Good Old Search branded card with the message Search like the web still has links." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Good Old Search" />
+    <meta
+      name="twitter:description"
+      content="A small search workbench for exact phrases, old docs, forum threads, source filters, exclusions, and one-click searches across useful engines."
+    />
+    <meta name="twitter:image" content="https://goodoldsearch.com/og-card.png" />
+    <meta name="twitter:image:alt" content="Good Old Search branded card with the message Search like the web still has links." />
+    <script>
+      (() => {
+        try {
+          const theme = localStorage.getItem("good-old-search-theme");
+          if (theme === "dark" || theme === "light") {
+            document.documentElement.dataset.theme = theme;
+          }
+        } catch {}
+      })();
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="./assets/main.js"></script>
+  </body>
+</html>

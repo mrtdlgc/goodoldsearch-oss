@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A Shodan query builder and Shodan search helper for ports, orgs, netblocks, HTTP titles, TLS certs, screenshots, cloud metadata, and exposure review."
+    />
+    <title>Shodan | Good Old Search</title>
+    <link rel="canonical" href="https://goodoldsearch.com/shodan.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Shodan | Good Old Search" />
+    <meta
+      property="og:description"
+      content="A Shodan query builder and search helper for ports, orgs, netblocks, HTTP titles, TLS certs, screenshots, and exposure review."
+    />
+    <meta property="og:url" content="https://goodoldsearch.com/shodan.html" />
+    <meta property="og:image" content="https://goodoldsearch.com/og-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Good Old Search branded card with the message Search like the web still has links." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Shodan | Good Old Search" />
+    <meta
+      name="twitter:description"
+      content="A Shodan query builder and search helper for ports, orgs, netblocks, HTTP titles, TLS certs, screenshots, and exposure review."
+    />
+    <meta name="twitter:image" content="https://goodoldsearch.com/og-card.png" />
+    <meta name="twitter:image:alt" content="Good Old Search branded card with the message Search like the web still has links." />
+    <script>
+      (() => {
+        try {
+          const theme = localStorage.getItem("good-old-search-theme");
+          if (theme === "dark" || theme === "light") {
+            document.documentElement.dataset.theme = theme;
+          }
+        } catch {}
+      })();
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="./assets/shodan.js"></script>
+  </body>
+</html>
